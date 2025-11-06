@@ -1,0 +1,80 @@
+# =========================================================
+# Root .gitignore for LOCATION_FINDER (Client + Server)
+# =========================================================
+
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build / output directories
+dist/
+build/
+client/.expo/
+client/android/app/build/
+client/ios/build/
+client/.expo-shared/
+
+# Expo / React Native specific
+*.expo/
+*.expo-shared/
+.expo/
+.expo-shared/
+web-build/
+*.apk
+*.aab
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Environment variables
+.env
+.env.*
+client/.env
+client/.env.*
+server/.env
+server/.env.*
+
+# Cache / temporary files
+.cache/
+.expo/
+.expo-shared/
+.tmp/
+temp/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+*.swp
+*.swo
+ehthumbs.db
+Icon?
+Thumbs.db
+
+# Lock files (optional – keep if you prefer reproducible installs)
+# Uncomment if you don’t want lockfiles in Git
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Expo credentials / debug files
+*.p12
+*.key
+*.mobileprovision
+*.jks
+*.keystore
